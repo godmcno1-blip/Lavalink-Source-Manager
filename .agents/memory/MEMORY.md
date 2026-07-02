@@ -1,0 +1,3 @@
+- [play-dl runtime dependency](play-dl-play-audio.md) — play-dl always requires play-audio at import; must install it as a real dep even if unused, esbuild-external play-opus only.
+- [Stale node process holds port after restart](stale-port-after-restart.md) — workflow restart can leave orphaned `node dist/index.mjs` holding the port, causing EADDRINUSE; kill manually via ps/kill.
+- [GodLink: MySQL over Postgres decision](godlink-mysql-choice.md) — user explicitly requires external MySQL persistence, refused Replit's built-in Postgres.
