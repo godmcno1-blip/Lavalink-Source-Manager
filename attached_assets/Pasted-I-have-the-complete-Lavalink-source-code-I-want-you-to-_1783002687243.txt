@@ -1,0 +1,91 @@
+I have the complete Lavalink source code.
+
+I want you to create a fully rebranded and enhanced version called GodLink.
+
+IMPORTANT REQUIREMENTS:
+
+- Replace all visible occurrences of "Lavalink" with "GodLink".
+- Add custom branding such as:
+  - Powered by JoydeepMCPE
+  - GodLink by JoydeepMCPE
+- Update startup logs, API responses, package names, banners, comments, metadata, and branding references where appropriate.
+- Keep all existing Lavalink functionality intact.
+- DO NOT remove, simplify, disable, or downgrade any feature.
+- Maintain full Lavalink API compatibility so existing Lavalink clients can connect without modification.
+- Preserve all REST endpoints, WebSocket events, player management, filters, queue handling, track loading, statistics, metrics, authentication, plugins, node communication, load balancing, monitoring features, and DAVE/E2EE compatibility.
+- Preserve support for future Lavalink-compatible clients.
+
+NODE.JS MIGRATION:
+
+- Rewrite the entire project from Java/Kotlin to Node.js.
+- Use modern Node.js architecture.
+- Use Express or Fastify for REST APIs.
+- Use ws for WebSocket communication.
+- Use mysql2 for database operations.
+- Use FFmpeg and prism-media for audio processing.
+- Use play-dl and yt-dlp integration for source loading.
+- Use a modular and scalable architecture.
+
+DATABASE REQUIREMENTS:
+
+- Use MySQL as the primary database.
+- Remove file-based persistence wherever possible.
+- Store all required data in MySQL.
+- Implement automatic database initialization.
+- Implement migrations and schema generation.
+- Optimize queries for production workloads.
+
+PERFORMANCE REQUIREMENTS:
+
+- Production-ready architecture.
+- Multi-node support.
+- Cluster support.
+- Horizontal scalability.
+- Automatic failover.
+- Automatic reconnection.
+- Health monitoring.
+- Metrics endpoint.
+- Advanced logging.
+- Error tracking.
+- Resource optimization.
+- High concurrency support.
+
+SECURITY REQUIREMENTS:
+
+- API authentication.
+- Token-based authorization.
+- Request validation.
+- Rate limiting.
+- Secure WebSocket authentication.
+- Environment variable configuration.
+- Production security best practices.
+
+REPLIT REQUIREMENTS:
+
+- Fully compatible with Replit.
+- package.json must contain every required dependency.
+- npm install should install everything automatically.
+- npm start must launch the entire system successfully.
+- Include all configuration files required for deployment.
+- Generate .replit and replit.nix if required.
+- Optimize memory usage for Replit deployments.
+
+CODE GENERATION RULES:
+
+- Generate complete production-ready code.
+- Do not generate placeholders.
+- Do not generate pseudo code.
+- Do not generate incomplete files.
+- Do not skip implementation details.
+- Do not summarize code.
+- Do not shorten large files.
+- Output complete implementations.
+- If the response becomes too large, continue automatically in the next message until the entire codebase is finished.
+
+BEFORE GENERATING CODE:
+
+Analyze the provided Lavalink source code and create a complete feature parity report.
+
+Then rebuild it as GodLink while preserving every existing feature.
+
+The final result must be a standalone, production-grade, Node.js-based Lavalink alternative called GodLink with JoydeepMCPE branding and full Lavalink compatibility.
